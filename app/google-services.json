@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "593734602192",
+    "project_id": "authapp-ed1dc",
+    "storage_bucket": "authapp-ed1dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:593734602192:android:053d3e6bd04783ef947dd5",
+        "android_client_info": {
+          "package_name": "com.example.foodie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAT75rroDgbLENKNZuEAQY6U6UdxKatKFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:593734602192:android:ade8fdb26a333919947dd5",
+        "android_client_info": {
+          "package_name": "com.example.foodifi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAT75rroDgbLENKNZuEAQY6U6UdxKatKFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:593734602192:android:5095da618e3e1c1a947dd5",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAT75rroDgbLENKNZuEAQY6U6UdxKatKFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
